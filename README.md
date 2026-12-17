@@ -109,7 +109,7 @@ Explore the repository cards below on my GitHub profile, or use the project link
 <p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ani27051982&bg_color=07111F&color=D4DFEA&line=22D3C5&point=38BDF8&area=true&hide_border=true" alt="GitHub contribution activity graph for Animesh Kumar Dubey" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ani27051982&theme=github_dark" alt="GitHub contribution activity graph for Animesh Kumar Dubey" />
 </p>
 
 <p align="center">
