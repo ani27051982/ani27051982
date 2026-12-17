@@ -288,10 +288,14 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 <!-- AUTO:ACTIVITY:START -->
 | When | What |
 |---|---|
-| Dec 17, 2026 | Created branch `main` in [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
-| Dec 7, 2026 | Pushed to [predictive-maintenance-aiml-capstone](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) |
-| Dec 7, 2026 | Created branch `main` in [predictive-maintenance-aiml-capstone](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) |
-| Dec 7, 2026 | Made [predictive-maintenance-aiml-capstone](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) public |
+| Dec 17, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
+| Dec 17, 2026 | Pushed to [engineering-tutorials](https://github.com/ani27051982/engineering-tutorials) |
+| Dec 17, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
+| Dec 16, 2026 | Made [engineering-tutorials](https://github.com/ani27051982/engineering-tutorials) public |
+| Dec 17, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
+| Dec 17, 2026 | Created branch `main` in [ani27051982](https://github.com/ani27051982/ani27051982) |
+| Dec 17, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
+| Dec 16, 2026 | Made [ai-engineering-portfolio-](https://github.com/ani27051982/ai-engineering-portfolio-) public |
 <!-- AUTO:ACTIVITY:END -->
 
 <p align="center"><b>Latest releases</b><br/><sub>Refreshed automatically from my repositories</sub></p>
