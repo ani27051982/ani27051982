@@ -1,6 +1,6 @@
 <!-- Profile header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,45:0B2438,100:0F766E&height=210&section=header&text=Animesh%20Kumar%20Dubey&fontSize=42&fontColor=F4FAFF&fontAlignY=36&animation=fadeIn&desc=AI%20ARCHITECT%20%7C%20ENGINEERING%20LEADER%20%7C%20HANDS-ON%20BUILDER&descAlignY=58&descSize=14" alt="Animesh Kumar Dubey — AI Architect and Engineering Leader" />
+  <img width="100%" src="./profile-banner-motion.gif" alt="Animated dark navy banner for Animesh Kumar Dubey, AI Architect and Engineering Leader" />
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=22D3C5&center=true&vCenter=true&width=900&lines=GenAI+%C2%B7+RAG+%C2%B7+Agentic+Systems;Java+%C2%B7+Spring+Boot+%C2%B7+Kafka;Cloud+Platforms+%C2%B7+Distributed+Systems;From+architecture+to+production" alt="Rotating headlines: GenAI, RAG, Agentic Systems, Java, Kafka, Cloud and Distributed Systems" />
@@ -13,6 +13,8 @@
 
 
 ## 01 About Me
+
+<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
 
 
 <p align="center">
@@ -28,17 +30,19 @@ Hi, I’m **Animesh** — an AI architect and engineering leader who works acros
 ## Contents
 
 
-| 01 · About Me | 02 · Tech Stack | 03 · Focus Areas |
+| 01 · About Me | 02 · Tech Stack | 03 · Selected Projects |
 |---|---|---|
-| [Introduction](#01-about-me) | [Technologies](#02-tech-stack) | [What I’m building](#03-current-focus) |
+| [Introduction](#01-about-me) | [Technologies](#02-tech-stack) | [Project showcase](#03-selected-projects) |
 
 
-| 04 · Experience | 05 · Selected Projects | 06 · GitHub Activity |
+| 04 · Featured Repositories | 05 · Experience | 06 · GitHub Activity |
 |---|---|---|
-| [Career overview](#04-experience) | [Project highlights](#05-selected-projects) | [Stats and contributions](#06-github-activity) |
+| [Career overview](#05-experience) | [Project highlights](#04-featured-repositories) | [Stats and contributions](#06-github-activity) |
 
 
 ## 02 Tech Stack
+
+<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
 
 
 <p align="center">
@@ -58,7 +62,9 @@ Hi, I’m **Animesh** — an AI architect and engineering leader who works acros
   <img src="./tech-stack-motion.gif" width="100%" alt="Animated technology stack highlighting GenAI, Agentic Systems, Java, cloud, streaming and delivery tools" />
 </p>
 
-## 03 · Selected Projects
+## 03 Selected Projects
+
+<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
 
 <p align="center">
   <img src="./projects-motion.gif" width="100%" alt="Animated highlights for PayWise AI, Predictive Maintenance and SuperKart Forecasting" />
@@ -71,11 +77,42 @@ Hi, I’m **Animesh** — an AI architect and engineering leader who works acros
 | **SuperKart Forecasting** | End-to-end retail sales forecasting | [Open project](https://github.com/ani27051982/superkart-sales-forecasting) |
 | **AI Engineering Portfolio** | Selected AI and architecture work | [Open repository](https://github.com/ani27051982/ai-engineering-portfolio-) |
 
-## 04 · Featured Repositories
+## 04 Featured Repositories
+
+<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
 
 Explore the repository cards below on my GitHub profile, or use the project links above to open a specific repository. The native GitHub repository cards are rendered by GitHub, so their appearance and motion cannot be customized through the README.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=ani27051982&repo=buildwithgemini-paywise-ai&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA&icon_color=38BDF8" alt="PayWise AI repository card" />
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=ani27051982&repo=predictive-maintenance-aiml-capstone&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA&icon_color=38BDF8" alt="Predictive Maintenance repository card" />
+</p>
+
+## 05 Experience
+
+<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
+
+<p align="center">
+  <img src="./experience-timeline.gif" width="100%" alt="Animated career timeline: SnehaIT, ConstaCloud, Persistent, HCLTech and Cognizant, with role focus and years" />
+</p>
+
+| Employer | Experience focus | Years |
+|---|---|---|
+| **SnehaIT Solutions** | Java/J2EE, backend engineering and technical leadership | 2009–2018 |
+| **ConstaCloud** | SaaS platform engineering, multi-tenancy and cloud services | 2018–2020 |
+| **Persistent** | Senior Engineering Lead, retail checkout and order integrations | 2021–2022 |
+| **HCLTech** | Document-processing engineering delivery | 2023 |
+| **Cognizant** | Architecture across mortgage, AI and cloud-native platforms | 2023–2026 |
+
+## 06 GitHub Activity
+
+<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ani27051982&bg_color=07111F&color=D4DFEA&line=22D3C5&point=38BDF8&area=true&hide_border=true" alt="GitHub contribution activity graph for Animesh Kumar Dubey" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ani27051982&show_icons=true&hide_border=true&bg_color=0B1324&title_color=22D3C5&icon_color=38BDF8&text_color=D4DFEA&rank_icon=github" alt="GitHub contribution and repository statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ani27051982&layout=compact&langs_count=7&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA" alt="Languages in public repositories" />
 </p>
