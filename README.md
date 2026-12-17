@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/animeshkumardubey/"><img src="https://img.shields.io/badge/LinkedIn-animeshkumardubey-22D3C5?style=for-the-badge&logo=linkedin&logoColor=22D3C5&labelColor=0B1324" alt="LinkedIn" /></a>
   <a href="https://ani27051982.github.io/animesh-kumar-dubey-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=38BDF8&labelColor=0B1324" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Open_to_work-AI_Architect_·_Applied_AI_·_Eng_Leadership-34D399?style=for-the-badge&labelColor=0B1324" alt="Open to AI Architect, Applied AI and Engineering Leadership roles" />
-  <img src="https://img.shields.io/badge/Claude_Certified-Architect-22D3C5?style=for-the-badge&logo=anthropic&logoColor=22D3C5&labelColor=0B1324" alt="Claude Certified Architect" />
+  <img src="https://img.shields.io/badge/Claude_Certified_Architect-Professional-22D3C5?style=for-the-badge&logo=anthropic&logoColor=22D3C5&labelColor=0B1324" alt="Claude Certified Architect – Professional" />
 </p>
 
 <p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
@@ -86,7 +86,7 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 <details>
 <summary align="center"><b>See the full stack</b>: <code>pip install animesh-kumar-dubey</code></summary>
 <br />
-<p align="center"><img width="100%" src="./assets/stack-install.svg" alt="Full tech stack shown as a terminal install: languages, services, GenAI, retrieval, ML and MLOps, streaming, cloud, data, delivery and security" /></p>
+<p align="center"><img width="100%" src="./assets/stack-install.svg" alt="Full tech stack shown as a terminal install: languages, services, GenAI, retrieval, ML and MLOps, streaming, cloud, data, data engineering, delivery and security" /></p>
 
 | Area | Tools and technologies |
 |---|---|
@@ -94,9 +94,10 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 | **GenAI & agents** | OpenAI · Claude · Gemini · LangChain · LangGraph · Google ADK · MCP · LiteLLM · RAG · tool-calling agents · LoRA / QLoRA |
 | **Machine learning & MLOps** | scikit-learn · XGBoost · Feast · MLflow · Airflow · KServe · LLM-as-judge evaluation · canary and shadow releases |
 | **Streaming & architecture** | Kafka · Kafka Streams · Apache Flink · Spark · event-driven systems · microservices · CQRS · Saga |
+| **Data engineering & governance** | Databricks · Spark · data quality checks · data lineage · data mesh |
 | **Cloud & containers** | AWS · Azure · GCP · EKS · GKE · Kubernetes · Docker · Terraform · Jenkins · GitHub Actions |
 | **Data & retrieval** | PostgreSQL · pgvector · Chroma · Redis · MySQL · MongoDB · Elasticsearch · Oracle · Cosmos DB · DynamoDB |
-| **Reliability & security** | Grafana · OpenTelemetry · CloudWatch · OAuth2 · JWT · RBAC · audit trails · circuit breakers |
+| **Reliability & security** | Grafana · Splunk · OpenTelemetry · CloudWatch · OAuth2 · JWT · RBAC · audit trails · circuit breakers |
 
 </details>
 
@@ -231,7 +232,13 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 <a id="certifications"></a>
 <p align="center"><img width="100%" src="./assets/section-06.svg" alt="06 Certifications and Education" /></p>
 
-<p align="center"><img width="100%" src="./assets/certs-education.svg" alt="Certifications: Claude Certified Architect Foundations; Google Deploy an Agent with ADK, Accelerate Development with Antigravity, Build with Gemini; six OpenAI practitioner certifications. Education: IIT Kanpur, Amity University Online, Sikkim Manipal University" /></p>
+<p align="center"><img width="100%" src="./assets/certs-education.svg" alt="Certifications: Claude Certified Architect Professional (August 2026) and Foundations; Google Deploy an Agent with ADK, Accelerate Development with Antigravity, Build with Gemini; six OpenAI practitioner certifications. Education: IIT Kanpur, Amity University Online, Sikkim Manipal University" /></p>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/b04dbab8-3878-4074-995b-560d0696e2a3"><img src="./assets/badges/claude-certified-architect-professional.png" width="120" alt="Claude Certified Architect – Professional badge from Anthropic, issued August 29, 2026; verify on Credly" /></a>
+  <br />
+  <sub><b>Claude Certified Architect – Professional</b> · Anthropic · Aug 2026 · <a href="https://www.credly.com/badges/b04dbab8-3878-4074-995b-560d0696e2a3">Verify on Credly</a></sub>
+</p>
 
 <p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
 
