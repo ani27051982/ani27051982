@@ -1,4 +1,4 @@
-<!-- Animated, responsive GitHub profile header -->
+<!-- Profile header -->
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,45:0B2438,100:0F766E&height=210&section=header&text=Animesh%20Kumar%20Dubey&fontSize=42&fontColor=F4FAFF&fontAlignY=36&animation=fadeIn&desc=AI%20ARCHITECT%20%7C%20ENGINEERING%20LEADER%20%7C%20HANDS-ON%20BUILDER&descAlignY=58&descSize=14" alt="Animesh Kumar Dubey — AI Architect and Engineering Leader" />
 </p>
@@ -10,56 +10,83 @@
   <a href="https://www.linkedin.com/in/animeshkumardubey/"><img src="https://img.shields.io/badge/LinkedIn-0B1324?style=for-the-badge&logo=linkedin&logoColor=22D3C5" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=ani27051982&style=for-the-badge&color=0f766e&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
-<p align="center"><em>Designing and building useful, reliable software across AI, cloud and distributed platforms.</em></p>
 
----
+## 01 About Me
 
-## 01 · About me
+```python
+# about.py
+from dataclasses import dataclass
 
-I’m an AI architect and engineering leader with **16+ years in software engineering**. I work across banking, payments, fintech, retail, insurance and SaaS—connecting business goals to architecture, implementation and production operations.
+@dataclass
+class Engineer:
+    name: str = "Animesh Kumar Dubey"
+    role: str = "AI Architect & Engineering Leader"
+    experience: str = "16+ years building production software"
+    domains: tuple = ("banking", "payments", "fintech", "retail", "insurance", "SaaS")
+    focus: tuple = ("GenAI", "RAG", "Agentic Systems", "Cloud Platforms")
 
-- I lead engineering teams and stay close to system design, code and delivery.
-- I’m focused on **GenAI, RAG, Agentic Systems**, real-time ML and cloud-native platforms.
-- I enjoy modernizing distributed systems with clear service boundaries, event-driven design and dependable operations.
-- Based in India · [Portfolio](https://ani27051982.github.io/animesh-kumar-dubey-portfolio/) · [LinkedIn](https://www.linkedin.com/in/animeshkumardubey/)
+    def introduction(self) -> str:
+        return (
+            "I turn complex business problems into secure, reliable systems — "
+            "from architecture and code through production operations."
+        )
 
-## 02 · Focus areas
+me = Engineer()
+print(me.introduction())
+```
 
-| AI systems | Platform engineering | Architecture |
+Hi, I’m **Animesh** — an AI architect and engineering leader who works across **GenAI, RAG, Agentic Systems, Java, cloud platforms, and distributed systems**. I lead teams while staying hands-on with architecture and implementation.
+
+## 02 Index
+
+| 01 · About Me | 02 · Tech Stack | 03 · Focus Areas |
 |---|---|---|
-| RAG, agentic workflows, model routing, tool use, evaluation and human review | Java, Spring Boot, Kafka, Python, Kubernetes, AWS, Azure and GCP | Domain-driven design, event-driven systems, APIs, observability, security and modernization |
+| [Introduction](#01-about-me) | [Technologies](#02-tech-stack) | [What I’m building](#03-current-focus) |
 
-## 03 · Tech stack
+| 04 · Experience | 05 · Selected Projects | 06 · GitHub Activity |
+|---|---|---|
+| [Career overview](#04-experience) | [Project highlights](#05-selected-projects) | [Stats and contributions](#06-github-activity) |
+
+## 02 Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,python,ts,js,aws,azure,gcp,docker,kubernetes,postgres,mongodb,redis,elasticsearch,git,github&perline=8" alt="Java, Spring, Python, TypeScript, JavaScript, AWS, Azure, GCP, Docker, Kubernetes, PostgreSQL, MongoDB, Redis, Elasticsearch, Git and GitHub" />
 </p>
-<p align="center">
-  <img src="https://img.shields.io/badge/GenAI-RAG%20%7C%20Agents%20%7C%20MCP-0B1324?style=flat-square&labelColor=0f766e" alt="GenAI: RAG, Agents and MCP" />
-  <img src="https://img.shields.io/badge/Backend-Spring%20Boot%20%7C%20WebFlux%20%7C%20FastAPI-0B1324?style=flat-square&labelColor=0f766e" alt="Backend stack" />
-  <img src="https://img.shields.io/badge/Streaming-Kafka%20%7C%20Event--driven-0B1324?style=flat-square&labelColor=0f766e" alt="Streaming stack" />
-</p>
 
-## 04 · Selected work
+| Area | Tools and technologies |
+|---|---|
+| **AI & Agentic Systems** | GenAI · RAG · tool-calling agents · LangChain · LangGraph · MCP · model evaluation |
+| **Backend & APIs** | Java · Spring Boot · Spring WebFlux · Python · FastAPI · REST · GraphQL |
+| **Streaming & architecture** | Kafka · Kafka Streams · event-driven systems · microservices · DDD · CQRS · Saga |
+| **Cloud & delivery** | AWS · Azure · GCP · Kubernetes · Docker · Terraform · Jenkins · GitHub Actions |
+| **Data & observability** | PostgreSQL · MongoDB · Redis · Elasticsearch · Prometheus · Grafana · OpenTelemetry |
 
-| Project | What it explores | Repository |
+## 03 Current Focus
+
+- Building reliable GenAI and RAG workflows with evaluation, guardrails, and human review.
+- Modernizing payment and enterprise platforms with clear service boundaries and event-driven integration.
+- Bringing AI systems from prototype through deployment, observability, and ongoing operations.
+
+## 04 Experience
+
+- **Cognizant** — Engineering leadership and hands-on architecture across banking, mortgage, GenAI, and cloud-native platforms.
+- **HCLTech** — Engineering delivery for document-processing systems.
+- **Persistent** — Technical leadership for retail checkout and order integrations.
+- **ConstaCloud** — SaaS platform engineering, multi-tenancy, and cloud services.
+- **SnehaIT Solutions** — Backend engineering and Java/J2EE technical leadership.
+
+## 05 Selected Projects
+
+| Project | Focus | Repository |
 |---|---|---|
-| **PayWise AI** | AI-assisted payment and financial workflows | [Open project](https://github.com/ani27051982/buildwithgemini-paywise-ai) |
-| **Predictive maintenance** | Machine-learning workflow for equipment fault prediction | [Open project](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) |
-| **SuperKart forecasting** | End-to-end retail sales forecasting project | [Open project](https://github.com/ani27051982/superkart-sales-forecasting) |
-| **AI engineering portfolio** | Selected architecture, engineering and AI work | [Open project](https://github.com/ani27051982/ai-engineering-portfolio-) |
+| **PayWise AI** | AI-assisted payment and financial workflows | [Open](https://github.com/ani27051982/buildwithgemini-paywise-ai) |
+| **Predictive maintenance** | Machine-learning workflow for equipment fault prediction | [Open](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) |
+| **SuperKart forecasting** | End-to-end retail sales forecasting | [Open](https://github.com/ani27051982/superkart-sales-forecasting) |
+| **AI engineering portfolio** | Selected architecture, engineering, and AI work | [Open](https://github.com/ani27051982/ai-engineering-portfolio-) |
 
-For the full project stories and architecture, visit my [portfolio site](https://ani27051982.github.io/animesh-kumar-dubey-portfolio/).
+See the [portfolio site](https://ani27051982.github.io/animesh-kumar-dubey-portfolio/) for longer project stories and architecture.
 
-## 05 · Engineering experience
-
-- **Cognizant** · Engineering leadership and hands-on architecture across banking, mortgage, GenAI and cloud-native platforms.
-- **HCLTech** · Engineering delivery for document-processing systems.
-- **Persistent** · Technical leadership for retail checkout and order integrations.
-- **ConstaCloud** · SaaS platform engineering, multi-tenancy and cloud services.
-- **SnehaIT Solutions** · Backend engineering and Java/J2EE technical leadership.
-
-## 06 · GitHub activity
+## 06 GitHub Activity
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ani27051982&show_icons=true&hide_border=true&bg_color=0B1324&title_color=22D3C5&icon_color=38BDF8&text_color=D4DFEA&rank_icon=github" alt="GitHub profile statistics" />
@@ -67,7 +94,7 @@ For the full project stories and architecture, visit my [portfolio site](https:/
 </p>
 <p align="center"><img src="https://streak-stats.demolab.com?user=ani27051982&theme=transparent&hide_border=true&background=0B1324&ring=22D3C5&fire=F59E0B&currStreakLabel=22D3C5" alt="GitHub contribution streak" /></p>
 
-## 07 · Connect
+## 07 Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/animeshkumardubey/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0B1324?style=for-the-badge&logo=linkedin&logoColor=22D3C5" alt="Connect on LinkedIn" /></a>
