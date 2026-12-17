@@ -274,7 +274,12 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 <p align="center"><b>Recent activity</b><br/><sub>Refreshed automatically from my public GitHub events</sub></p>
 
 <!-- AUTO:ACTIVITY:START -->
-_Recent activity appears here after the first automatic refresh._
+| When | What |
+|---|---|
+| Dec 17, 2026 | Created branch `main` in [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
+| Dec 7, 2026 | Pushed to [predictive-maintenance-aiml-capstone](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) |
+| Dec 7, 2026 | Created branch `main` in [predictive-maintenance-aiml-capstone](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) |
+| Dec 7, 2026 | Made [predictive-maintenance-aiml-capstone](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) public |
 <!-- AUTO:ACTIVITY:END -->
 
 <p align="center"><b>Latest releases</b><br/><sub>Refreshed automatically from my repositories</sub></p>
