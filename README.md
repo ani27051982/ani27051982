@@ -108,6 +108,8 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 
 <p align="center"><img width="100%" src="./assets/current-focus.svg" alt="Current focus: enterprise GenAI platform, agentic systems, RAG Production Patterns, real-time ML, Claude Certified Architect, MCA at Amity University Online" /></p>
 
+<p align="center"><img width="100%" src="./assets/auto/now-building.svg" alt="Now building: the repositories I have committed to in the last 30 days, refreshed automatically from my commits" /></p>
+
 <p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
 
 <!-- 04 Career highlights -->
@@ -248,6 +250,8 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
   <img src="https://streak-stats.demolab.com?user=ani27051982&hide_border=true&background=0B1324&ring=22D3C5&fire=38BDF8&currStreakLabel=22D3C5&sideLabels=D4DFEA&currStreakNum=D4DFEA&sideNums=D4DFEA&dates=8BA3BF" alt="GitHub contribution streak" />
 </p>
 
+<p align="center"><img width="100%" src="./assets/auto/yearly.svg" alt="Yearly highlights of my public GitHub work, refreshed automatically" /></p>
+
 <p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
 
 <!-- 08 Code -->
@@ -267,11 +271,27 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 | [superkart-sales-forecasting](https://github.com/ani27051982/superkart-sales-forecasting) | Product-store sales forecasting with a Random Forest model (R² 0.9236) |
 | [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) | Source of my portfolio site |
 
+<p align="center"><b>Recent activity</b><br/><sub>Refreshed automatically from my public GitHub events</sub></p>
+
+<!-- AUTO:ACTIVITY:START -->
+_Recent activity appears here after the first automatic refresh._
+<!-- AUTO:ACTIVITY:END -->
+
+<p align="center"><b>Latest releases</b><br/><sub>Refreshed automatically from my repositories</sub></p>
+
+<!-- AUTO:RELEASES:START -->
+_No releases yet. New releases from my repositories show up here on their own._
+<!-- AUTO:RELEASES:END -->
+
+<p align="center"><img width="100%" src="./assets/auto/pagespeed.svg" alt="Live PageSpeed scores of my portfolio, mobile and desktop, checked daily" /></p>
+
 <p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
 
 <!-- 09 Contributions -->
 <a id="contribution-graph"></a>
 <p align="center"><img width="100%" src="./assets/section-09.svg" alt="09 Contribution Graph" /></p>
+
+<p align="center"><img width="100%" src="./assets/auto/skyline.svg" alt="3D contribution skyline of my last 12 months on GitHub, refreshed automatically" /></p>
 
 <p align="center"><img width="100%" src="https://ghchart.rshah.org/22D3C5/ani27051982" alt="My GitHub contributions over the last year" /></p>
 
