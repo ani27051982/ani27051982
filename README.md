@@ -52,3 +52,30 @@ Hi, I’m **Animesh** — an AI architect and engineering leader who works acros
 | **Backend & APIs** | Java · Spring Boot · Spring WebFlux · Python · FastAPI · REST · GraphQL |
 | **Streaming & architecture** | Kafka · Kafka Streams · event-driven systems · microservices · DDD · CQRS · Saga |
 | **Cloud & delivery** | AWS · Azure · GCP · Kubernetes · Docker · Terraform · Jenkins · GitHub Actions |
+
+
+<p align="center">
+  <img src="./tech-stack-motion.gif" width="100%" alt="Animated technology stack highlighting GenAI, Agentic Systems, Java, cloud, streaming and delivery tools" />
+</p>
+
+## 03 · Selected Projects
+
+<p align="center">
+  <img src="./projects-motion.gif" width="100%" alt="Animated highlights for PayWise AI, Predictive Maintenance and SuperKart Forecasting" />
+</p>
+
+| Project | Focus | Repository |
+|---|---|---|
+| **PayWise AI** | AI-assisted payment and financial workflows | [Open project](https://github.com/ani27051982/buildwithgemini-paywise-ai) |
+| **Predictive Maintenance** | Machine-learning workflow for equipment fault prediction | [Open project](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) |
+| **SuperKart Forecasting** | End-to-end retail sales forecasting | [Open project](https://github.com/ani27051982/superkart-sales-forecasting) |
+| **AI Engineering Portfolio** | Selected AI and architecture work | [Open repository](https://github.com/ani27051982/ai-engineering-portfolio-) |
+
+## 04 · Featured Repositories
+
+Explore the repository cards below on my GitHub profile, or use the project links above to open a specific repository. The native GitHub repository cards are rendered by GitHub, so their appearance and motion cannot be customized through the README.
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ani27051982&repo=buildwithgemini-paywise-ai&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA&icon_color=38BDF8" alt="PayWise AI repository card" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ani27051982&repo=predictive-maintenance-aiml-capstone&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA&icon_color=38BDF8" alt="Predictive Maintenance repository card" />
+</p>
