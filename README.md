@@ -1,6 +1,6 @@
 <!-- Animated, responsive GitHub profile header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1324,45:123B50,100:16AFA5&height=210&section=header&text=Animesh%20Kumar%20Dubey&fontSize=42&fontColor=F4FAFF&fontAlignY=36&animation=fadeIn&desc=AI%20ARCHITECT%20%7C%20ENGINEERING%20LEADER%20%7C%20HANDS-ON%20BUILDER&descAlignY=58&descSize=14" alt="Animesh Kumar Dubey — AI Architect and Engineering Leader" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,45:0B2438,100:0F766E&height=210&section=header&text=Animesh%20Kumar%20Dubey&fontSize=42&fontColor=F4FAFF&fontAlignY=36&animation=fadeIn&desc=AI%20ARCHITECT%20%7C%20ENGINEERING%20LEADER%20%7C%20HANDS-ON%20BUILDER&descAlignY=58&descSize=14" alt="Animesh Kumar Dubey — AI Architect and Engineering Leader" />
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=22D3C5&center=true&vCenter=true&width=900&lines=GenAI+%C2%B7+RAG+%C2%B7+Agentic+Systems;Java+%C2%B7+Spring+Boot+%C2%B7+Kafka;Cloud+Platforms+%C2%B7+Distributed+Systems;From+architecture+to+production" alt="Rotating headlines: GenAI, RAG, Agentic Systems, Java, Kafka, Cloud and Distributed Systems" />
@@ -11,7 +11,6 @@
   <img src="https://komarev.com/ghpvc/?username=ani27051982&style=for-the-badge&color=0f766e&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 <p align="center"><em>Designing and building useful, reliable software across AI, cloud and distributed platforms.</em></p>
-<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ani27051982&bg_color=0B1324&color=D4DFEA&line=22D3C5&point=38BDF8&area=true&hide_border=true" alt="Live GitHub contribution activity graph" /></p>
 
 ---
 
