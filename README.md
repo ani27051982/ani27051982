@@ -11,6 +11,7 @@
   <img src="https://komarev.com/ghpvc/?username=ani27051982&style=for-the-badge&color=0f766e&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 <p align="center"><em>Designing and building useful, reliable software across AI, cloud and distributed platforms.</em></p>
+<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ani27051982&bg_color=0B1324&color=D4DFEA&line=22D3C5&point=38BDF8&area=true&hide_border=true" alt="Live GitHub contribution activity graph" /></p>
 
 ---
 
@@ -65,9 +66,7 @@ For the full project stories and architecture, visit my [portfolio site](https:/
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ani27051982&show_icons=true&hide_border=true&bg_color=0B1324&title_color=22D3C5&icon_color=38BDF8&text_color=D4DFEA&rank_icon=github" alt="GitHub profile statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ani27051982&layout=compact&langs_count=7&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA" alt="Most-used public repository languages" />
 </p>
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ani27051982&bg_color=0B1324&color=D4DFEA&line=22D3C5&point=38BDF8&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=ani27051982&theme=transparent&hide_border=true&background=0B1324&ring=22D3C5&fire=F59E0B&currStreakLabel=22D3C5" alt="GitHub contribution streak" /></p>
 
 ## 07 · Connect
 
@@ -75,5 +74,4 @@ For the full project stories and architecture, visit my [portfolio site](https:/
   <a href="https://www.linkedin.com/in/animeshkumardubey/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0B1324?style=for-the-badge&logo=linkedin&logoColor=22D3C5" alt="Connect on LinkedIn" /></a>
   <a href="https://ani27051982.github.io/animesh-kumar-dubey-portfolio/"><img src="https://img.shields.io/badge/Explore_my_portfolio-0B1324?style=for-the-badge&logo=googlechrome&logoColor=22D3C5" alt="Explore my portfolio" /></a>
 </p>
-<p align="center"><sub>Project-specific business metrics will be added when I provide the confirmed figures.</sub></p>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:16AFA5,55:123B50,100:0B1324&height=95&section=footer" alt="" /></p>
