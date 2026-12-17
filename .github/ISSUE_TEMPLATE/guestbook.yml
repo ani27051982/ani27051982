@@ -1,0 +1,18 @@
+name: Sign the guestbook
+description: Say hello or leave a note for Animesh.
+title: "[Guestbook] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Your name
+      placeholder: How should I call you?
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Your note
+      placeholder: Say hello, share feedback or leave a note.
+    validations:
+      required: true

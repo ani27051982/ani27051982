@@ -1,118 +1,302 @@
-<!-- Profile header -->
+<!-- Header -->
 <p align="center">
-  <img width="100%" src="./profile-banner-motion.gif" alt="Animated dark navy banner for Animesh Kumar Dubey, AI Architect and Engineering Leader" />
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=22D3C5&center=true&vCenter=true&width=900&lines=GenAI+%C2%B7+RAG+%C2%B7+Agentic+Systems;Java+%C2%B7+Spring+Boot+%C2%B7+Kafka;Cloud+Platforms+%C2%B7+Distributed+Systems;From+architecture+to+production" alt="Rotating headlines: GenAI, RAG, Agentic Systems, Java, Kafka, Cloud and Distributed Systems" />
-</p>
-<p align="center">
-  <a href="https://ani27051982.github.io/animesh-kumar-dubey-portfolio/"><img src="https://img.shields.io/badge/Portfolio-0B1324?style=for-the-badge&logo=googlechrome&logoColor=22D3C5" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/animeshkumardubey/"><img src="https://img.shields.io/badge/LinkedIn-0B1324?style=for-the-badge&logo=linkedin&logoColor=22D3C5" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ani27051982&style=for-the-badge&color=0f766e&label=PROFILE+VIEWS" alt="Profile views" />
+  <img width="100%" src="./assets/header.svg" alt="Animesh Kumar Dubey, AI Architect and Engineering Leader" />
 </p>
 
-
-## 01 About Me
-
-<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
-
-
 <p align="center">
-  <img src="./about-typing.gif" width="100%" alt="Animated about.py code typing itself, followed by the introduction output" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3C5&center=true&vCenter=true&width=900&lines=Building+AI+that+works+in+production%2C+not+just+demos;AI+Architect+%26+Engineering+Leader;Claude+Certified+Architect;GenAI+%C2%B7+RAG+%C2%B7+Agents;Java+%C2%B7+Spring+Boot+%C2%B7+Kafka;16%2B+years+in+fintech%2C+payments%2C+retail+and+more" alt="Rotating headlines: Building AI that works in production, AI Architect and Engineering Leader, Claude Certified Architect, GenAI, RAG, Agents, Java, Spring Boot, Kafka" />
 </p>
 
-
-
-
-Hi, I’m **Animesh** — an AI architect and engineering leader who works across **GenAI, RAG, Agentic Systems, Java, cloud platforms, and distributed systems**. I lead teams while staying hands-on with architecture and implementation.
-
-
-## Contents
-
-
-| 01 · About Me | 02 · Tech Stack | 03 · Selected Projects |
-|---|---|---|
-| [Introduction](#01-about-me) | [Technologies](#02-tech-stack) | [Project showcase](#03-selected-projects) |
-
-
-| 04 · Featured Repositories | 05 · Experience | 06 · GitHub Activity |
-|---|---|---|
-| [Career overview](#05-experience) | [Project highlights](#04-featured-repositories) | [Stats and contributions](#06-github-activity) |
-
-
-## 02 Tech Stack
-
-<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
-
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,ts,js,aws,azure,gcp,docker,kubernetes,postgres,mongodb,redis,elasticsearch,git,github&perline=8" alt="Java, Spring, Python, TypeScript, JavaScript, AWS, Azure, GCP, Docker, Kubernetes, PostgreSQL, MongoDB, Redis, Elasticsearch, Git and GitHub" />
+  <a href="https://github.com/ani27051982"><img src="https://img.shields.io/badge/%40ani27051982-0B1324?style=for-the-badge&logo=github&logoColor=22D3C5" alt="@ani27051982" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ani27051982&style=for-the-badge&color=22D3C5&labelColor=0B1324&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/ani27051982?style=for-the-badge&logo=github&labelColor=0B1324&color=22D3C5" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/ani27051982?style=for-the-badge&logo=github&labelColor=0B1324&color=38BDF8" alt="GitHub stars" />
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/animeshkumardubey/"><img src="https://img.shields.io/badge/LinkedIn-animeshkumardubey-22D3C5?style=for-the-badge&logo=linkedin&logoColor=22D3C5&labelColor=0B1324" alt="LinkedIn" /></a>
+  <a href="https://ani27051982.github.io/animesh-kumar-dubey-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=38BDF8&labelColor=0B1324" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Open_to_work-AI_Architect_·_Applied_AI_·_Eng_Leadership-34D399?style=for-the-badge&labelColor=0B1324" alt="Open to AI Architect, Applied AI and Engineering Leadership roles" />
+  <img src="https://img.shields.io/badge/Claude_Certified-Architect-22D3C5?style=for-the-badge&logo=anthropic&logoColor=22D3C5&labelColor=0B1324" alt="Claude Certified Architect" />
 </p>
 
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- 01 About -->
+<a id="about"></a>
+<p align="center"><img width="100%" src="./assets/section-01.svg" alt="01 About Me" /></p>
+
+<p align="center"><img width="100%" src="./assets/about-card.svg" alt="Most AI demos never reach production. Mine do. 16+ years, 25 to 30 engineers led, 2,000+ AI workflows a month, 99.95% availability" /></p>
+
+<p align="center"><img width="100%" src="./assets/about-code.svg" alt="about.py: a Python class with my role, location, experience, team, industries, GenAI work, impact and the roles I'm open to, typing itself out" /></p>
+
+<details>
+<summary align="center"><b>Read my full About</b></summary>
+<br />
+
+**Most AI demos never reach production. Mine do. 🚀**
+
+I'm an AI architect and engineering leader with 16+ years of building systems that have to work: in banking, payments, cards, fintech, e-commerce, retail, insurance and SaaS. Today I lead 25 to 30 engineers through 3 sub-leads at Cognizant, and I still write code.
+
+- 🤖 **Generative AI that earns its keep:** a multi-tenant LLM gateway across OpenAI, Claude and Gemini, with routing, fallback, quotas, caching, audit trails and tenant-filtered RAG on pgvector. It runs 2,000+ automated workflows a month, automates about 70% of escalations and cut serving cost by 30%.
+- 🧠 **Agents and models:** tool-calling agents with MCP, LangGraph and Google ADK on Spring AI and LiteLLM. Fine-tuning open models with LoRA and QLoRA. Model serving on MLflow and KServe with canary and shadow testing.
+- 🛡️ **Real-time ML where mistakes cost money:** a fraud decisioning platform at 92% precision, 95% recall and ROC-AUC 0.97, with decisions under 100 ms.
+- ⚙️ **Java at scale:** Spring Boot, WebFlux and Kafka services at 10K+ requests a second with sub-100 ms p99. A treasury liquidity platform modernized for 3x traffic at 60% lower infrastructure cost.
+- 📈 **How I lead:** I start from the business problem, agree latency, security and data-access requirements with product, architecture and security teams, and take it to production. Our platforms run at 99.95% availability, with 74% faster recovery and 38% shorter delivery cycles. My teams have earned 6 promotions with retention above 95%.
+
+👋 Open to **AI Architect, Applied AI and Engineering Leadership** roles. Let's talk.
+
+</details>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote of the day" />
+</p>
+
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- Contents -->
+<p align="center"><img width="100%" src="./assets/section-contents.svg" alt="Contents" /></p>
+
+<p align="center">
+  <a href="#about"><img src="./assets/toc-01.svg" width="24%" alt="01 About Me" /></a>
+  <a href="#tech-stack"><img src="./assets/toc-02.svg" width="24%" alt="02 Tech Stack" /></a>
+  <a href="#current-focus"><img src="./assets/toc-03.svg" width="24%" alt="03 Current Focus" /></a>
+  <a href="#career-highlights"><img src="./assets/toc-04.svg" width="24%" alt="04 Career Highlights" /></a>
+  <a href="#featured-projects"><img src="./assets/toc-05.svg" width="24%" alt="05 Featured Projects" /></a>
+  <a href="#certifications"><img src="./assets/toc-06.svg" width="24%" alt="06 Certifications and Education" /></a>
+  <a href="#github-stats"><img src="./assets/toc-07.svg" width="24%" alt="07 GitHub Stats" /></a>
+  <a href="#code-on-github"><img src="./assets/toc-08.svg" width="24%" alt="08 Code on GitHub" /></a>
+  <a href="#contribution-graph"><img src="./assets/toc-09.svg" width="24%" alt="09 Contribution Graph" /></a>
+  <a href="#connect"><img src="./assets/toc-10.svg" width="24%" alt="10 Connect With Me" /></a>
+  <a href="#guestbook"><img src="./assets/toc-11.svg" width="24%" alt="11 Guestbook" /></a>
+</p>
+
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- 02 Tech stack -->
+<a id="tech-stack"></a>
+<p align="center"><img width="100%" src="./assets/section-02.svg" alt="02 Tech Stack" /></p>
+
+<p align="center"><img width="100%" src="./assets/stack-flow.svg" alt="Request path of the AI Copilot and Multi-Agent Framework, from user request through OAuth2, Spring Boot, the LLM gateway, Redis, RAG on pgvector, tool-calling agents and GPT-4.5 or Claude to PostgreSQL and the response" /></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,ts,js,aws,azure,gcp,docker,kubernetes,kafka,postgres,mongodb,redis,elasticsearch,terraform,jenkins,githubactions,git,github&perline=10" alt="Java, Spring, Python, TypeScript, JavaScript, AWS, Azure, GCP, Docker, Kubernetes, Kafka, PostgreSQL, MongoDB, Redis, Elasticsearch, Terraform, Jenkins, GitHub Actions, Git and GitHub" />
+</p>
+
+<details>
+<summary align="center"><b>See the full stack</b>: <code>pip install animesh-kumar-dubey</code></summary>
+<br />
+<p align="center"><img width="100%" src="./assets/stack-install.svg" alt="Full tech stack shown as a terminal install: languages, services, GenAI, retrieval, ML and MLOps, streaming, cloud, data, delivery and security" /></p>
 
 | Area | Tools and technologies |
 |---|---|
-| **AI & Agentic Systems** | GenAI · RAG · tool-calling agents · LangChain · LangGraph · MCP · model evaluation |
-| **Backend & APIs** | Java · Spring Boot · Spring WebFlux · Python · FastAPI · REST · GraphQL |
-| **Streaming & architecture** | Kafka · Kafka Streams · event-driven systems · microservices · DDD · CQRS · Saga |
-| **Cloud & delivery** | AWS · Azure · GCP · Kubernetes · Docker · Terraform · Jenkins · GitHub Actions |
+| **Languages & services** | Java · Python · JavaScript / TypeScript · SQL · Spring Boot · Spring WebFlux · Spring AI · FastAPI |
+| **GenAI & agents** | OpenAI · Claude · Gemini · LangChain · LangGraph · Google ADK · MCP · LiteLLM · RAG · tool-calling agents · LoRA / QLoRA |
+| **Machine learning & MLOps** | scikit-learn · XGBoost · Feast · MLflow · Airflow · KServe · LLM-as-judge evaluation · canary and shadow releases |
+| **Streaming & architecture** | Kafka · Kafka Streams · Apache Flink · Spark · event-driven systems · microservices · CQRS · Saga |
+| **Cloud & containers** | AWS · Azure · GCP · EKS · GKE · Kubernetes · Docker · Terraform · Jenkins · GitHub Actions |
+| **Data & retrieval** | PostgreSQL · pgvector · Chroma · Redis · MySQL · MongoDB · Elasticsearch · Oracle · Cosmos DB · DynamoDB |
+| **Reliability & security** | Grafana · OpenTelemetry · CloudWatch · OAuth2 · JWT · RBAC · audit trails · circuit breakers |
 
+</details>
+
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- 03 Current focus -->
+<a id="current-focus"></a>
+<p align="center"><img width="100%" src="./assets/section-03.svg" alt="03 Current Focus" /></p>
+
+<p align="center"><img width="100%" src="./assets/current-focus.svg" alt="Current focus: enterprise GenAI platform, agentic systems, RAG Production Patterns, real-time ML, Claude Certified Architect, MCA at Amity University Online" /></p>
+
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- 04 Career highlights -->
+<a id="career-highlights"></a>
+<p align="center"><img width="100%" src="./assets/section-04.svg" alt="04 Career Highlights" /></p>
+
+<p align="center"><img width="100%" src="./assets/timeline.svg" alt="Career timeline from SnehaIT Solutions in 2009 to Cognizant today" /></p>
+
+<details>
+<summary><b>Manager Projects · Cognizant Technology Solutions</b> · Oct 2023 – Present · Bengaluru, Remote</summary>
+<br />
+
+- Own back-end architecture and technical strategy for a European banking client; lead 25–30 engineers through 3 sub-leads and stay hands-on.
+- Enterprise GenAI: 2,000+ automated workflows a month, about 70% of escalations automated, LLM serving cost down 30%.
+- Fraud decisioning at 92% precision, 95% recall and ROC-AUC 0.97, with decisions under 100 ms.
+- Payments modernization: about 3x throughput, about 40% fewer incidents, monthly releases to several a week.
+- Treasury platform: 3x capacity, 60% lower infrastructure cost, 70% better release efficiency.
+- 99.95% availability, 74% faster recovery, 38% shorter delivery cycles; 6 promotions on my teams and retention above 95%.
+
+</details>
+
+<details>
+<summary><b>Senior Consultant · HCLTech</b> · May 2023 – Sep 2023 · Noida, Remote</summary>
+<br />
+
+- Real-time compliance engine flagging risk in under 5 seconds; regulatory penalties down 40%.
+- Model serving on MLflow, Airflow, FastAPI and KServe with canary and shadow releases.
+- Document-processing platform taken from zero to first production release.
+- Five legacy services migrated; production incidents down 30%, issue detection 15% faster, release cycle from 10 days to 5.
+
+</details>
+
+<details>
+<summary><b>Career break · Professional development</b> · Aug 2022 – May 2023</summary>
+<br />
+
+- Self-directed upskilling in cloud-native architecture, distributed systems and modern engineering practice.
+
+</details>
+
+<details>
+<summary><b>Sr. Engineering lead · Persistent Systems</b> · Jul 2021 – Aug 2022 · Pune Division, Remote</summary>
+<br />
+
+- Led a team of 8 on a large-scale retail commerce platform.
+- Conversion up 85%, search 70% faster, checkout failures down 25%.
+- 10K+ requests a second at sub-100 ms p99, throughput up 20%, data-loss incidents down 90%.
+
+</details>
+
+<details>
+<summary><b>Sr. Software Engineer · ConstaCloud</b> · Jun 2018 – Aug 2020 · Greater Raipur Area</summary>
+<br />
+
+- Backend for a multi-tenant B2B SaaS platform serving 50+ customers.
+- Onboarding from 6 hours to 2, 25 applications migrated to AWS, release time from 6 hours to 1.
+- About 40% fewer incidents, 99% uptime; mentored 4 engineers.
+
+</details>
+
+<details>
+<summary><b>Senior Software Engineer · SnehaIT Solutions</b> · Feb 2009 – May 2018 · Bhilai</summary>
+<br />
+
+- Grew from software engineer to Java/J2EE technical lead (2016–2018), leading a team of 15.
+- Delivered 45 applications for 39 clients; release time and defects down 50%; key queries 75% faster.
+- Mentored 25 junior engineers.
+
+</details>
+
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- 05 Projects -->
+<a id="featured-projects"></a>
+<p align="center"><img width="100%" src="./assets/section-05.svg" alt="05 Featured Projects" /></p>
+
+<h3 align="center">Spotlight</h3>
+
+<p align="center"><img width="100%" src="./assets/spotlight-copilot.svg" alt="Spotlight: AI Copilot and Multi-Agent Framework (Agentic GenAI): 15,000 users, 2,000+ workflows a month, 70% of escalations automated, 30% lower LLM serving cost" /></p>
+<p align="center"><img width="100%" src="./assets/spotlight-fraud.svg" alt="Spotlight: AI-Powered Real-Time Fraud Detection Platform: 92% precision, 95% recall, ROC-AUC 0.97, under 100 ms per decision, 45% fewer false positives" /></p>
+<p align="center"><img width="100%" src="./assets/spotlight-payments.svg" alt="Spotlight: Cloud-Native Payment Modernization Platform: 200,000 transactions a day, 50,000 requests a second at peak, about 3x throughput, about 40% fewer incidents" /></p>
+
+<h3 align="center">Featured</h3>
 
 <p align="center">
-  <img src="./tech-stack-motion.gif" width="100%" alt="Animated technology stack highlighting GenAI, Agentic Systems, Java, cloud, streaming and delivery tools" />
+  <img width="49%" src="./assets/project-docintel.svg" alt="GenAI-Powered Document Intelligence and Claims Automation: 500,000 documents a month, 99% extraction accuracy, 40% less manual effort, 2.5 days to 5 hours" />
+  <img width="49%" src="./assets/project-treasury.svg" alt="Treasury Liquidity Platform Modernization: 1 million transactions a day, 3x capacity, 60% lower infrastructure cost, 70% better release efficiency" />
 </p>
-
-## 03 Selected Projects
-
-<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
-
 <p align="center">
-  <img src="./projects-motion.gif" width="100%" alt="Animated highlights for PayWise AI, Predictive Maintenance and SuperKart Forecasting" />
+  <img width="49%" src="./assets/project-serving.svg" alt="Model Serving Platform with Canary and Shadow Releases: 15 production models, 55% faster releases" />
+  <img width="49%" src="./assets/project-reco.svg" alt="AI-Driven Recommendation and Personalization Engine: 85% higher conversion, search 70% faster, 25% fewer checkout failures, 10K+ requests a second" />
+</p>
+<p align="center">
+  <img width="49%" src="./assets/project-rag.svg" alt="RAG Production Patterns, open source reference implementation: 30 to 60% lower LLM cost with semantic caching" />
+  <a href="https://github.com/ani27051982/predictive-maintenance-aiml-capstone"><img width="49%" src="./assets/project-predmaint.svg" alt="Predictive Maintenance of Automobile Engines: 68.8% of faulty engines caught, 73.9% alert precision" /></a>
 </p>
 
-| Project | Focus | Repository |
+<details>
+<summary align="center"><b>Project index</b>: every project with its role and outcomes</summary>
+<br />
+
+| Project | My role | Outcomes |
 |---|---|---|
-| **PayWise AI** | AI-assisted payment and financial workflows | [Open project](https://github.com/ani27051982/buildwithgemini-paywise-ai) |
-| **Predictive Maintenance** | Machine-learning workflow for equipment fault prediction | [Open project](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) |
-| **SuperKart Forecasting** | End-to-end retail sales forecasting | [Open project](https://github.com/ani27051982/superkart-sales-forecasting) |
-| **AI Engineering Portfolio** | Selected AI and architecture work | [Open repository](https://github.com/ani27051982/ai-engineering-portfolio-) |
+| **AI Copilot & Multi-Agent Framework (Agentic GenAI)** | GenAI Architect, team of 20 | 15,000 users · 2,000+ workflows a month · 70% of escalations automated · LLM serving cost −30% |
+| **AI-Powered Real-Time Fraud Detection Platform** | Architect and engineering lead | 92% precision · 95% recall · ROC-AUC 0.97 · <100 ms decisions · 100,000 transactions a day · false positives −45% · manual investigation −40% |
+| **Cloud-Native Payment Modernization Platform** | Architect, 25–30 engineers | 200,000 transactions a day · peaks of 50,000 req/s · ~3x throughput · ~40% fewer incidents · monthly → several releases a week |
+| **GenAI-Powered Document Intelligence & Claims Automation** | Architect, team of 25 | 500,000 documents a month · 99% extraction accuracy · manual effort −40% · 2.5 days → 5 hours |
+| **Treasury Liquidity Platform Modernization** | Architect, team of 15 | 1M transactions a day · 3x capacity · infrastructure cost −60% · release efficiency +70% |
+| **Model Serving Platform with Canary and Shadow Releases** | Architect, 8–9 engineers | 15 production models · releases 55% faster · shadow and canary testing · one-call rollback |
+| **AI-Driven Recommendation & Personalization Engine** | Architect, team of 8 | Conversion +85% · search 70% faster · checkout failures −25% · 10K+ req/s · data loss −90% |
+| **RAG Production Patterns - Open Source Reference Implementation** | Sole author | LLM cost −30 to 60% with semantic caching · hybrid search, reranking, citations, model tiering, LLM-as-judge |
+| **[Predictive Maintenance of Automobile Engines](https://github.com/ani27051982/predictive-maintenance-aiml-capstone)** | Sole author | 68.8% of faulty engines caught (1,695 of 2,463) · 73.9% alert precision · macro F1 0.63 · 19,535 readings · AWS deployment in testing |
 
-## 04 Featured Repositories
+</details>
 
-<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
 
-Explore the repository cards below on my GitHub profile, or use the project links above to open a specific repository. The native GitHub repository cards are rendered by GitHub, so their appearance and motion cannot be customized through the README.
+<!-- 06 Certifications -->
+<a id="certifications"></a>
+<p align="center"><img width="100%" src="./assets/section-06.svg" alt="06 Certifications and Education" /></p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ani27051982&repo=buildwithgemini-paywise-ai&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA&icon_color=38BDF8" alt="PayWise AI repository card" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ani27051982&repo=predictive-maintenance-aiml-capstone&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA&icon_color=38BDF8" alt="Predictive Maintenance repository card" />
-</p>
+<p align="center"><img width="100%" src="./assets/certs-education.svg" alt="Certifications: Claude Certified Architect Foundations; Google Deploy an Agent with ADK, Accelerate Development with Antigravity, Build with Gemini; six OpenAI practitioner certifications. Education: IIT Kanpur, Amity University Online, Sikkim Manipal University" /></p>
 
-## 05 Experience
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
 
-<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
-
-<p align="center">
-  <img src="./experience-timeline.gif" width="100%" alt="Animated career timeline: SnehaIT, ConstaCloud, Persistent, HCLTech and Cognizant, with role focus and years" />
-</p>
-
-| Employer | Experience focus | Years |
-|---|---|---|
-| **SnehaIT Solutions** | Java/J2EE, backend engineering and technical leadership | 2009–2018 |
-| **ConstaCloud** | SaaS platform engineering, multi-tenancy and cloud services | 2018–2020 |
-| **Persistent** | Senior Engineering Lead, retail checkout and order integrations | 2021–2022 |
-| **HCLTech** | Document-processing engineering delivery | 2023 |
-| **Cognizant** | Architecture across mortgage, AI and cloud-native platforms | 2023–2026 |
-
-## 06 GitHub Activity
-
-<p align="center"><img src="./section-shimmer.gif" width="100%" alt="Subtle animated teal shimmer divider" /></p>
+<!-- 07 Stats -->
+<a id="github-stats"></a>
+<p align="center"><img width="100%" src="./assets/section-07.svg" alt="07 GitHub Stats" /></p>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ani27051982&theme=github_dark" alt="GitHub contribution activity graph for Animesh Kumar Dubey" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ani27051982&theme=github_dark" alt="GitHub contribution summary" />
+</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ani27051982&show_icons=true&hide_border=true&bg_color=0B1324&title_color=22D3C5&icon_color=38BDF8&text_color=D4DFEA&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ani27051982&layout=compact&langs_count=7&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ani27051982&hide_border=true&background=0B1324&ring=22D3C5&fire=38BDF8&currStreakLabel=22D3C5&sideLabels=D4DFEA&currStreakNum=D4DFEA&sideNums=D4DFEA&dates=8BA3BF" alt="GitHub contribution streak" />
 </p>
 
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- 08 Code -->
+<a id="code-on-github"></a>
+<p align="center"><img width="100%" src="./assets/section-08.svg" alt="08 Code on GitHub" /></p>
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ani27051982&show_icons=true&hide_border=true&bg_color=0B1324&title_color=22D3C5&icon_color=38BDF8&text_color=D4DFEA&rank_icon=github" alt="GitHub contribution and repository statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ani27051982&layout=compact&langs_count=7&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA" alt="Languages in public repositories" />
+  <a href="https://github.com/ani27051982/buildwithgemini-paywise-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ani27051982&repo=buildwithgemini-paywise-ai&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA&icon_color=38BDF8" alt="PayWise AI repository card" /></a>
+  <a href="https://github.com/ani27051982/predictive-maintenance-aiml-capstone"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ani27051982&repo=predictive-maintenance-aiml-capstone&hide_border=true&bg_color=0B1324&title_color=22D3C5&text_color=D4DFEA&icon_color=38BDF8" alt="Predictive Maintenance repository card" /></a>
 </p>
+
+| Repository | What it is |
+|---|---|
+| [buildwithgemini-paywise-ai](https://github.com/ani27051982/buildwithgemini-paywise-ai) | PayWise AI: an expense, subscription and payment assistant built with Google's Agent Development Kit and Gemini |
+| [predictive-maintenance-aiml-capstone](https://github.com/ani27051982/predictive-maintenance-aiml-capstone) | Engine-condition classification with MLflow tracking, tests and a GitHub Actions pipeline |
+| [visit-with-us-mlops](https://github.com/ani27051982/visit-with-us-mlops) | End-to-end MLOps pipeline that predicts wellness-tourism package purchases |
+| [superkart-sales-forecasting](https://github.com/ani27051982/superkart-sales-forecasting) | Product-store sales forecasting with a Random Forest model (R² 0.9236) |
+| [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) | Source of my portfolio site |
+
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- 09 Contributions -->
+<a id="contribution-graph"></a>
+<p align="center"><img width="100%" src="./assets/section-09.svg" alt="09 Contribution Graph" /></p>
+
+<p align="center"><img width="100%" src="https://ghchart.rshah.org/22D3C5/ani27051982" alt="My GitHub contributions over the last year" /></p>
+
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- 10 Connect -->
+<a id="connect"></a>
+<p align="center"><img width="100%" src="./assets/section-10.svg" alt="10 Connect With Me" /></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/animeshkumardubey/"><img width="32%" src="./assets/connect-linkedin.svg" alt="LinkedIn: in/animeshkumardubey" /></a>
+  <a href="https://ani27051982.github.io/animesh-kumar-dubey-portfolio/"><img width="32%" src="./assets/connect-portfolio.svg" alt="Portfolio site" /></a>
+  <a href="https://github.com/ani27051982"><img width="32%" src="./assets/connect-github.svg" alt="GitHub: @ani27051982" /></a>
+</p>
+<p align="center">Open to <b>AI Architect, Applied AI and Engineering Leadership</b> roles. Let's talk.</p>
+
+<p align="center"><img width="100%" src="./assets/divider.svg" alt="" /></p>
+
+<!-- 11 Guestbook -->
+<a id="guestbook"></a>
+<p align="center"><img width="100%" src="./assets/section-11.svg" alt="11 Guestbook" /></p>
+
+<p align="center">
+  <a href="https://github.com/ani27051982/ani27051982/issues/new?template=guestbook.yml"><img width="49%" src="./assets/guestbook-sign.svg" alt="Sign the guestbook" /></a>
+  <a href="https://github.com/ani27051982/ani27051982/issues?q=is%3Aissue+%5BGuestbook%5D+in%3Atitle"><img width="49%" src="./assets/guestbook-read.svg" alt="Read the guestbook" /></a>
+</p>
+
+<p align="center"><img width="100%" src="./assets/footer.svg" alt="" /></p>

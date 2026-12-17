@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="120" viewBox="0 0 590 120" role="img" aria-label="Sign the guestbook">
+<title>Sign the guestbook</title>
+<style>
+.sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}
+.fade{opacity:0;animation:fade .8s ease-out forwards}
+.rise{opacity:0;animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.6s ease-out forwards}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.flow{stroke-dasharray:6 10;animation:flow 1.2s linear infinite}
+.glow{stroke-dasharray:120 1600;animation:glow 6s linear infinite}
+@keyframes fade{to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-32}}
+@keyframes glow{to{stroke-dashoffset:-1720}}
+</style>
+
+<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F1B2E"/><stop offset="1" stop-color="#0B1324"/></linearGradient></defs><rect x="1" y="1" width="588" height="118" rx="14" fill="url(#bgG)" stroke="#1E3350" stroke-width="1.5"/><rect x="1" y="1" width="588" height="118" rx="14" fill="none" stroke="#22D3C5" stroke-width="2" stroke-linecap="round" class="glow" style="stroke-dasharray:140 1420"/>
+<circle cx="34" cy="40" r="6" fill="#22D3C5" class="pulse"/>
+<g class="rise"><text x="52" y="46" class="sans" font-size="20" fill="#D4DFEA" font-weight="800" text-anchor="start" >Sign the guestbook</text></g>
+<g class="fade" style="animation-delay:0.30s"><text x="26" y="86" class="sans" font-size="14" fill="#8BA3BF" font-weight="400" text-anchor="start" >Say hello, share feedback or leave a note for me.</text></g>
+<text x="564" y="46" class="sans" font-size="22" fill="#22D3C5" font-weight="700" text-anchor="end" >↗</text>
+
+</svg>
