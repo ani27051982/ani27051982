@@ -37,7 +37,7 @@ print(me.introduction())
 
 Hi, I’m **Animesh** — an AI architect and engineering leader who works across **GenAI, RAG, Agentic Systems, Java, cloud platforms, and distributed systems**. I lead teams while staying hands-on with architecture and implementation.
 
-## 02 Index
+## Contents
 
 | 01 · About Me | 02 · Tech Stack | 03 · Focus Areas |
 |---|---|---|
