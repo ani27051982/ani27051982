@@ -173,10 +173,10 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 </details>
 
 <details>
-<summary><b>Senior Software Engineer · SnehaIT Solutions</b> · Feb 2009 – May 2018 · Bhilai</summary>
+<summary><b>Junior Developer → Project Manager · SnehaIT Solutions</b> · Feb 2009 – May 2018 · Bhilai</summary>
 <br />
 
-- Grew from software engineer to Java/J2EE technical lead (2016–2018), leading a team of 15.
+- Junior Developer (2009–2011), Senior Software Developer (2011–2013), Team Lead (2013–2016) and Project Manager (2016–2018), leading a team of 15.
 - Delivered 45 applications for 39 clients; release time and defects down 50%; key queries 75% faster.
 - Mentored 25 junior engineers.
 
