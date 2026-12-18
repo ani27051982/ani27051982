@@ -33,12 +33,27 @@ export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
 
 for attempt in 1 2 3 4 5 6; do
   rm -rf "$WORK/b"
-  if git fetch --quiet --depth 1 origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH" 2>/dev/null; then
+  git worktree prune
+  git branch -D "tmp-$BRANCH" >/dev/null 2>&1 || true
+  # ls-remote exits 2 only when the branch truly doesn't exist; any other
+  # failure (GitHub down, network) is retried rather than taken as "absent".
+  set +e
+  git ls-remote --exit-code --heads origin "refs/heads/$BRANCH" >/dev/null 2>&1
+  remote_state=$?
+  set -e
+  if [ "$remote_state" -eq 0 ]; then
+    if ! git fetch --quiet --depth 1 origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"; then
+      echo "Could not fetch $BRANCH (attempt $attempt); retrying."
+      sleep $((attempt * 5 + RANDOM % 5)); continue
+    fi
     git worktree add --quiet --detach "$WORK/b" "origin/$BRANCH"
-  else
+  elif [ "$remote_state" -eq 2 ]; then
     git worktree add --quiet --detach "$WORK/b" HEAD
     (cd "$WORK/b" && git checkout --quiet --orphan "tmp-$BRANCH" && git rm -rq --cached . && git clean -fdxq)
     printf '# Coverage badges\n\nWritten by CI on every push to the default branch. Do not edit by hand.\n' > "$WORK/b/README.md"
+  else
+    echo "Could not reach origin (attempt $attempt); retrying."
+    sleep $((attempt * 5 + RANDOM % 5)); continue
   fi
   cp "$SRC"/* "$WORK/b/"
   if [ -n "${BADGE_GROUP:-}" ]; then
