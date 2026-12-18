@@ -1,0 +1,62 @@
+#!/usr/bin/env bash
+# Publish the badge files in a folder (default .coverage-badges) to the
+# "badges" branch, so README badges always show the latest CI figure.
+# Runs only for pushes to the default branch. The job needs
+#   permissions: contents: write
+# and an actions/checkout step (it reuses the checkout's credentials).
+# With BADGE_GROUP=java set, it also refreshes java.json/java.svg on the
+# branch with the lowest figure among the java--*.json badges there.
+# Author: Animesh Kumar Dubey
+set -euo pipefail
+
+SRC="${1:-.coverage-badges}"
+BRANCH="${BADGE_BRANCH:-badges}"
+DEFAULT_REF="refs/heads/${DEFAULT_BRANCH:-main}"
+
+if [ "${GITHUB_EVENT_NAME:-}" != "push" ] || [ "${GITHUB_REF:-}" != "$DEFAULT_REF" ]; then
+  echo "Not a push to the default branch; badges not published."
+  exit 0
+fi
+if [ ! -d "$SRC" ] || [ -z "$(ls -A "$SRC")" ]; then
+  echo "No badge files in $SRC."
+  exit 0
+fi
+SRC="$(cd "$SRC" && pwd)"
+ROOT="$(git rev-parse --show-toplevel)"
+WORK="$(mktemp -d)"
+
+cd "$ROOT"
+git config --global user.name "github-actions[bot]"
+git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+for attempt in 1 2 3 4 5 6; do
+  rm -rf "$WORK/b"
+  if git fetch --quiet --depth 1 origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH" 2>/dev/null; then
+    git worktree add --quiet --detach "$WORK/b" "origin/$BRANCH"
+  else
+    git worktree add --quiet --detach "$WORK/b" HEAD
+    (cd "$WORK/b" && git checkout --quiet --orphan "tmp-$BRANCH" && git rm -rq --cached . && git clean -fdxq)
+    printf '# Coverage badges\n\nWritten by CI on every push to the default branch. Do not edit by hand.\n' > "$WORK/b/README.md"
+  fi
+  cp "$SRC"/* "$WORK/b/"
+  if [ -n "${BADGE_GROUP:-}" ]; then
+    python3 "$ROOT/.github/scripts/coverage_badge.py" --group "$BADGE_GROUP" --name "$BADGE_GROUP" \
+      --label "${BADGE_GROUP_LABEL:-coverage (lowest)}" --fail-under 0 --out "$WORK/b" >/dev/null
+  fi
+  (
+    cd "$WORK/b"
+    git add -A
+    if git diff --cached --quiet; then
+      echo "Badges unchanged."
+      exit 0
+    fi
+    git commit --quiet -m "Update coverage badges for ${GITHUB_SHA:0:7} [skip ci]"
+    git push --quiet origin "HEAD:refs/heads/$BRANCH"
+    echo "Badges published to $BRANCH."
+  ) && { git worktree remove --force "$WORK/b"; exit 0; }
+  git worktree remove --force "$WORK/b" || true
+  echo "Push to $BRANCH was rejected (attempt $attempt); retrying."
+  sleep $((attempt * 3 + RANDOM % 5))
+done
+echo "Could not publish badges after 6 attempts." >&2
+exit 1
