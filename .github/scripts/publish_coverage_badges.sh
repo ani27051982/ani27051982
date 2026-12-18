@@ -26,8 +26,10 @@ ROOT="$(git rev-parse --show-toplevel)"
 WORK="$(mktemp -d)"
 
 cd "$ROOT"
-git config --global user.name "github-actions[bot]"
-git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+# Commit as the Actions bot without touching any git config.
+export GIT_AUTHOR_NAME="github-actions[bot]" GIT_COMMITTER_NAME="github-actions[bot]"
+export GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
+export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
 
 for attempt in 1 2 3 4 5 6; do
   rm -rf "$WORK/b"
@@ -50,8 +52,10 @@ for attempt in 1 2 3 4 5 6; do
       echo "Badges unchanged."
       exit 0
     fi
-    git commit --quiet -m "Update coverage badges for ${GITHUB_SHA:0:7} [skip ci]"
-    git push --quiet origin "HEAD:refs/heads/$BRANCH"
+    # set -e is off inside a subshell on the left of &&, so check each step:
+    # a push rejected by a parallel job must fall through to the retry.
+    git commit --quiet --no-gpg-sign -m "Update coverage badges for ${GITHUB_SHA:0:7} [skip ci]" || exit 1
+    git push --quiet origin "HEAD:refs/heads/$BRANCH" || exit 1
     echo "Badges published to $BRANCH."
   ) && { git worktree remove --force "$WORK/b"; exit 0; }
   git worktree remove --force "$WORK/b" || true

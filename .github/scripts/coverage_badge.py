@@ -26,11 +26,22 @@ import xml.etree.ElementTree as ET
 
 
 def _cobertura(root):
-    covered = total = 0
-    for line in root.iter("line"):
-        total += 1
-        if int(line.get("hits", "0")) > 0:
-            covered += 1
+    # Count each source line once. Some tools (cargo-llvm-cov) list a line
+    # under both <class><lines> and <methods><method><lines>, so read the
+    # class-level lines and key them by file and line number.
+    lines = {}
+    classes = list(root.iter("class"))
+    if classes:
+        for cls in classes:
+            fname = cls.get("filename", cls.get("name", ""))
+            for line in cls.findall("lines/line"):
+                key = (fname, line.get("number"))
+                hit = int(float(line.get("hits", "0"))) > 0
+                lines[key] = lines.get(key, False) or hit
+    else:
+        for i, line in enumerate(root.iter("line")):
+            lines[i] = int(float(line.get("hits", "0"))) > 0
+    covered, total = sum(lines.values()), len(lines)
     if total == 0 and root.get("lines-valid"):
         return int(root.get("lines-covered", 0)), int(root.get("lines-valid", 0))
     return covered, total
