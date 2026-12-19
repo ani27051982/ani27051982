@@ -12,7 +12,7 @@
   <img src="https://komarev.com/ghpvc/?username=ani27051982&style=for-the-badge&color=22D3C5&labelColor=0B1324&label=PROFILE+VIEWS" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/ani27051982?style=for-the-badge&logo=github&labelColor=0B1324&color=22D3C5" alt="GitHub followers" />
   <img src="https://img.shields.io/github/stars/ani27051982?style=for-the-badge&logo=github&labelColor=0B1324&color=38BDF8" alt="GitHub stars" />
-  <a href="https://github.com/ani27051982/ani27051982/actions/workflows/profile-refresh.yml"><img src="https://img.shields.io/github/actions/workflow/status/ani27051982/ani27051982/profile-refresh.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=22D3C5&labelColor=0B1324&label=Profile%20refresh" alt="Profile refresh workflow status" /></a>
+  <a href="https://github.com/ani27051982/ani27051982/actions/workflows/profile-refresh.yml"><img src="https://github.com/ani27051982/ani27051982/actions/workflows/profile-refresh.yml/badge.svg?branch=main" alt="Profile refresh workflow status" /></a>
   <a href="https://github.com/ani27051982/ani27051982/actions/workflows/tests.yml"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ani27051982/ani27051982/badges/coverage.json&style=for-the-badge&logo=pytest&logoColor=22D3C5&labelColor=0B1324" alt="coverage" /></a>
 </p>
 <p align="center">
