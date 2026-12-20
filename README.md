@@ -300,14 +300,14 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 <!-- AUTO:ACTIVITY:START -->
 | When | What |
 |---|---|
-| Dec 18, 2026 | Pushed to [ai-engineering-portfolio-](https://github.com/ani27051982/ai-engineering-portfolio-) |
 | Dec 18, 2026 | Pushed to [engineering-tutorials](https://github.com/ani27051982/engineering-tutorials) |
-| Dec 18, 2026 | Pushed to [ai-engineering-portfolio-](https://github.com/ani27051982/ai-engineering-portfolio-) |
+| Dec 18, 2026 | Pushed to [opspilot](https://github.com/ani27051982/opspilot) |
 | Dec 18, 2026 | Pushed to [engineering-tutorials](https://github.com/ani27051982/engineering-tutorials) |
-| Dec 18, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
-| Dec 18, 2026 | Pushed to [superkart-sales-forecasting](https://github.com/ani27051982/superkart-sales-forecasting) |
+| Dec 18, 2026 | Pushed to [treasury-sentinel](https://github.com/ani27051982/treasury-sentinel) |
+| Dec 18, 2026 | Pushed to [opspilot](https://github.com/ani27051982/opspilot) |
 | Dec 18, 2026 | Pushed to [ai-engineering-portfolio-](https://github.com/ani27051982/ai-engineering-portfolio-) |
-| Dec 18, 2026 | Pushed to [superkart-sales-forecasting](https://github.com/ani27051982/superkart-sales-forecasting) |
+| Dec 18, 2026 | Pushed to [buildwithgemini-paywise-ai](https://github.com/ani27051982/buildwithgemini-paywise-ai) |
+| Dec 18, 2026 | Pushed to [opspilot](https://github.com/ani27051982/opspilot) |
 <!-- AUTO:ACTIVITY:END -->
 
 <p align="center"><b>Latest releases</b><br/><sub>Refreshed automatically from my repositories</sub></p>
