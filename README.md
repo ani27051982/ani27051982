@@ -304,14 +304,14 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 <!-- AUTO:ACTIVITY:START -->
 | When | What |
 |---|---|
+| Dec 23, 2026 | Pushed to [opspilot](https://github.com/ani27051982/opspilot) |
 | Dec 23, 2026 | Pushed to [my-projects](https://github.com/ani27051982/my-projects) |
-| Dec 22, 2026 | Pushed to [my-projects](https://github.com/ani27051982/my-projects) |
-| Dec 22, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
-| Dec 20, 2026 | Pushed to [my-projects](https://github.com/ani27051982/my-projects) |
-| Dec 20, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
-| Dec 20, 2026 | Pushed to [my-projects](https://github.com/ani27051982/my-projects) |
-| Dec 20, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
-| Dec 20, 2026 | Pushed to [my-projects](https://github.com/ani27051982/my-projects) |
+| Dec 23, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
+| Dec 23, 2026 | Pushed to [my-projects](https://github.com/ani27051982/my-projects) |
+| Dec 23, 2026 | Pushed to [treasury-sentinel](https://github.com/ani27051982/treasury-sentinel) |
+| Dec 23, 2026 | Pushed to [my-projects](https://github.com/ani27051982/my-projects) |
+| Dec 23, 2026 | Pushed to [treasury-sentinel](https://github.com/ani27051982/treasury-sentinel) |
+| Dec 23, 2026 | Pushed to [my-projects](https://github.com/ani27051982/my-projects) |
 <!-- AUTO:ACTIVITY:END -->
 
 <p align="center"><b>Latest releases</b><br/><sub>Refreshed automatically from my repositories</sub></p>
