@@ -88,6 +88,26 @@ def graphql(query, variables=None):
     return out["data"]
 
 
+def missing(e):
+    """True when GitHub says there is nothing there (an empty or removed repository).
+
+    Any other error stops the run, so the last good pictures stay in place
+    instead of new ones with a repository or its releases left out.
+    """
+    return e.code in (404, 409, 451)
+
+
+def user_commits(repo, since):
+    """Every commit of the user since then. GitHub hands out 100 a page."""
+    commits, page = [], 1
+    while True:
+        batch = rest(f"repos/{USER}/{repo}/commits?author={USER}&since={since}&per_page=100&page={page}")
+        commits += batch
+        if len(batch) < 100:
+            return commits
+        page += 1
+
+
 def fetch_all():
     data = {"fetched_at": NOW.isoformat()}
     user = rest(f"users/{USER}")
@@ -142,17 +162,19 @@ def fetch_all():
     for r in data["repos"]:
         if r["pushed_at"] and r["pushed_at"] >= since and r["name"] != USER:
             try:
-                commits = rest(
-                    f"repos/{USER}/{r['name']}/commits?author={USER}&since={since}&per_page=100"
-                )
+                commits = user_commits(r["name"], since)
             except urllib.error.HTTPError as e:
+                if not missing(e):
+                    raise
                 log("commits", r["name"], e)
                 continue
             if not commits:
                 continue
             try:
                 langs = rest(f"repos/{USER}/{r['name']}/languages")
-            except urllib.error.HTTPError:
+            except urllib.error.HTTPError as e:
+                if not missing(e):
+                    raise
                 langs = {}
             recent.append(
                 {
@@ -184,6 +206,8 @@ def fetch_all():
                     }
                 )
         except urllib.error.HTTPError as e:
+            if not missing(e):
+                raise
             log("releases", r["name"], e)
     rel.sort(key=lambda x: x["date"], reverse=True)
     data["releases"] = rel
@@ -207,23 +231,23 @@ def fetch_pagespeed(state):
             q.append(("key", PSI_KEY))
         url = "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?" + urllib.parse.urlencode(q)
         try:
-            res = _req(url, timeout=150)
+            lh = _req(url, timeout=150)["lighthouseResult"]
+            cats = lh["categories"]
+            audits = lh["audits"]
+            # A test that could not finish answers with empty scores; that counts as a failure too.
+            out[strategy] = {
+                "performance": round(cats["performance"]["score"] * 100),
+                "accessibility": round(cats["accessibility"]["score"] * 100),
+                "best-practices": round(cats["best-practices"]["score"] * 100),
+                "seo": round(cats["seo"]["score"] * 100),
+                "fcp": audits["first-contentful-paint"]["displayValue"],
+                "lcp": audits["largest-contentful-paint"]["displayValue"],
+                "cls": audits["cumulative-layout-shift"]["displayValue"],
+                "tbt": audits["total-blocking-time"]["displayValue"],
+            }
         except Exception as e:  # noqa: BLE001
             log("pagespeed", strategy, "failed:", e)
             return None
-        lh = res["lighthouseResult"]
-        cats = lh["categories"]
-        audits = lh["audits"]
-        out[strategy] = {
-            "performance": round(cats["performance"]["score"] * 100),
-            "accessibility": round(cats["accessibility"]["score"] * 100),
-            "best-practices": round(cats["best-practices"]["score"] * 100),
-            "seo": round(cats["seo"]["score"] * 100),
-            "fcp": audits["first-contentful-paint"]["displayValue"],
-            "lcp": audits["largest-contentful-paint"]["displayValue"],
-            "cls": audits["cumulative-layout-shift"]["displayValue"],
-            "tbt": audits["total-blocking-time"]["displayValue"],
-        }
     return out
 
 
@@ -514,9 +538,9 @@ def draw_pagespeed(ps, checked):
 
 def draw_pagespeed_waiting():
     W, H = 1000, 150
-    body = frame(W, H, "LIVE PERFORMANCE", "waiting for the first check")
-    body += t(32, 96, "PageSpeed scores for my portfolio appear here after the first daily check.", 15, TEXT)
-    return svg(W, H, body, "Live performance: waiting for the first check")
+    body = frame(W, H, "PORTFOLIO PERFORMANCE", "no scores yet")
+    body += t(32, 96, "Google PageSpeed has not accepted a check of my portfolio yet. The scores appear here when it does.", 15, TEXT)
+    return svg(W, H, body, "Portfolio performance: no PageSpeed scores yet")
 
 
 # ----------------------------------------------------------- README blocks
@@ -530,8 +554,9 @@ def repo_link(full):
 
 
 def activity_md(events):
-    rows = []
-    for e in events:
+    rows, pushed = [], set()
+    # GitHub's feed is not always in order, so sort it: newest first.
+    for e in sorted(events, key=lambda e: e["created_at"], reverse=True):
         typ, repo, p = e["type"], e["repo"]["name"], e.get("payload", {})
         if repo == f"{USER}/{USER}" and typ == "PushEvent":
             continue
@@ -566,9 +591,11 @@ def activity_md(events):
             text, key = f"Forked {repo_link(repo)}", ("fork", repo)
         if not text:
             continue
-        if rows and rows[-1]["key"] == key and key[0] == "push" and rows[-1]["n"] is not None:
-            continue
-        rows.append({"key": key, "n": 1, "text": text, "day": day})
+        if key[0] == "push":  # one row for each repository and day
+            if key in pushed:
+                continue
+            pushed.add(key)
+        rows.append({"text": text, "day": day})
         if len(rows) >= 8:
             break
     if not rows:
@@ -625,8 +652,10 @@ def main():
         write("pagespeed.svg", draw_pagespeed(ps, STAMP))
         state["pagespeed_at"] = NOW.isoformat()
         state["pagespeed"] = ps
+        state.pop("pagespeed_error_at", None)
     elif ps is None:
-        state["pagespeed_error_at"] = NOW.isoformat()
+        # When it began to fail. A new time on every run would make a commit every six hours.
+        state.setdefault("pagespeed_error_at", NOW.isoformat())
         if not os.path.exists(os.path.join(AUTO, "pagespeed.svg")):
             write("pagespeed.svg", draw_pagespeed_waiting())
     if not fixture:

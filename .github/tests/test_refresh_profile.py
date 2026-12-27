@@ -87,6 +87,27 @@ def scores(perf, acc, bp, seo):
     }
 
 
+def one_repo_rest(rp, path):
+    """GitHub's answers for a user with one repository, one commit and no release."""
+    if path == f"users/{rp.USER}":
+        return {"created_at": f"{rp.NOW.year}-01-01T00:00:00Z", "name": "x"}
+    if path.startswith(f"users/{rp.USER}/repos?"):
+        return [{"name": "alpha", "fork": False, "pushed_at": iso(rp, 1), "created_at": iso(rp, 9)}]
+    if "/commits" in path:
+        return [{"commit": {"message": "m", "author": {"date": iso(rp, 1)}}}]
+    return {} if "/languages" in path else []
+
+
+def empty_graphql(rp):
+    nothing = {
+        "contributionCalendar": {"totalContributions": 0}, "totalCommitContributions": 0,
+        "totalPullRequestContributions": 0, "totalIssueContributions": 0, "totalRepositoryContributions": 0,
+    }
+    return lambda query, variables: {
+        "user": {"contributionsCollection": nothing} if "weeks{" in query else {f"y{rp.NOW.year}": nothing}
+    }
+
+
 # ----------------------------------------------------------------- fetching
 def test_req_sends_token_only_to_github_and_parses_json(rp, monkeypatch):
     seen = []
@@ -187,7 +208,7 @@ def test_fetch_all_collects_every_section(rp, monkeypatch, capsys):
              "created_at": "2026-05-01T00:00:00Z"},
         ],
         ("beta", "commits"): http_error(409),
-        ("beta", "releases"): http_error(403),
+        ("beta", "releases"): http_error(404),
         ("gamma", "commits"): [],
         ("delta", "commits"): [commit("Fix bug", recent)],
         ("delta", "languages"): http_error(404),
@@ -271,6 +292,34 @@ def test_fetch_all_collects_every_section(rp, monkeypatch, capsys):
     assert "commits beta" in err and "releases beta" in err
 
 
+def test_fetch_all_counts_every_page_of_commits(rp, monkeypatch):
+    def fake_rest(path):
+        if "/commits" in path:
+            page = re.search(r"&page=(\d+)$", path)
+            size = 100 if not page or int(page.group(1)) < 3 else 3
+            return [{"commit": {"message": "m", "author": {"date": iso(rp, 1)}}}] * size
+        return one_repo_rest(rp, path)
+
+    monkeypatch.setattr(rp, "rest", fake_rest)
+    monkeypatch.setattr(rp, "graphql", empty_graphql(rp))
+    assert rp.fetch_all()["recent"][0]["count"] == 203
+
+
+@pytest.mark.parametrize("failing", ["commits", "languages", "releases"])
+def test_fetch_all_stops_when_github_fails(rp, monkeypatch, failing):
+    """A repository that GitHub could not answer for must not vanish from the published pictures."""
+
+    def fake_rest(path):
+        if f"/{failing}" in path:
+            raise http_error(502)
+        return one_repo_rest(rp, path)
+
+    monkeypatch.setattr(rp, "rest", fake_rest)
+    monkeypatch.setattr(rp, "graphql", empty_graphql(rp))
+    with pytest.raises(urllib.error.HTTPError):
+        rp.fetch_all()
+
+
 def test_fetch_pagespeed_skips_a_recent_check(rp, monkeypatch, capsys):
     monkeypatch.setattr(rp, "_req", lambda *a, **k: pytest.fail("should not call PageSpeed"))
     state = {"pagespeed_at": (rp.NOW - dt.timedelta(hours=2)).isoformat()}
@@ -314,6 +363,12 @@ def test_fetch_pagespeed_returns_none_when_the_api_fails(rp, monkeypatch, capsys
         raise http_error(429)
 
     monkeypatch.setattr(rp, "_req", boom)
+    assert rp.fetch_pagespeed({}) is None
+    assert "pagespeed mobile failed" in capsys.readouterr().err
+
+
+def test_fetch_pagespeed_returns_none_when_a_score_is_empty(rp, monkeypatch, capsys):
+    monkeypatch.setattr(rp, "_req", lambda url, timeout: pagespeed_result(None, 1, 1, 1))
     assert rp.fetch_pagespeed({}) is None
     assert "pagespeed mobile failed" in capsys.readouterr().err
 
@@ -469,7 +524,7 @@ def test_draw_pagespeed_colours_each_score(rp):
 def test_draw_pagespeed_waiting(rp):
     out = rp.draw_pagespeed_waiting()
     well_formed(out)
-    assert "waiting for the first check" in out
+    assert "no scores yet" in out
 
 
 # ----------------------------------------------------------- README blocks
@@ -501,11 +556,30 @@ def test_activity_md_describes_pushes_and_creates(rp):
     assert lines[:2] == ["| When | What |", "|---|---|"]
     assert lines[2:] == [
         f"| Dec 17, 2026 | Pushed 3 commits to [a](https://github.com/{u}/a) |",
-        "| Dec 16, 2026 | Pushed 1 commit to [other/x](https://github.com/other/x) |",
         f"| Dec 17, 2026 | Pushed to [b](https://github.com/{u}/b) |",
         f"| Dec 17, 2026 | Created repository [c](https://github.com/{u}/c) |",
         f"| Dec 17, 2026 | Created branch `feat` in [c](https://github.com/{u}/c) |",
         f"| Dec 17, 2026 | Released [v1.0](https://r/v1) of [c](https://github.com/{u}/c) |",
+        "| Dec 16, 2026 | Pushed 1 commit to [other/x](https://github.com/other/x) |",
+    ]
+
+
+def test_activity_md_sorts_the_feed_and_shows_a_repository_once_a_day(rp):
+    u = rp.USER
+    push = lambda name, at: {"type": "PushEvent", "repo": {"name": f"{u}/{name}"}, "created_at": at, "payload": {}}  # noqa: E731
+    events = [
+        push("a", "2026-12-23T09:00:00Z"),
+        push("b", "2026-12-24T10:00:00Z"),
+        push("a", "2026-12-23T08:00:00Z"),
+        push("c", "2026-12-23T07:00:00Z"),
+        push("a", "2026-12-23T06:00:00Z"),
+        push("a", "2026-12-24T09:00:00Z"),
+    ]
+    assert rp.activity_md(events).splitlines()[2:] == [
+        f"| Dec 24, 2026 | Pushed to [b](https://github.com/{u}/b) |",
+        f"| Dec 24, 2026 | Pushed to [a](https://github.com/{u}/a) |",
+        f"| Dec 23, 2026 | Pushed to [a](https://github.com/{u}/a) |",
+        f"| Dec 23, 2026 | Pushed to [c](https://github.com/{u}/c) |",
     ]
 
 
@@ -645,7 +719,7 @@ def test_main_live_run_records_a_pagespeed_failure(rp, tmp_path, monkeypatch, ca
     state = json.load(open(rp.STATE))
     assert state["pagespeed_at"] == "2026-01-01T00:00:00+00:00"
     assert state["pagespeed_error_at"] == rp.NOW.isoformat()
-    assert "waiting for the first check" in open(auto_file(rp, "pagespeed.svg")).read()
+    assert "no scores yet" in open(auto_file(rp, "pagespeed.svg")).read()
     assert "PageSpeed check failed" in summary.read_text()
 
     capsys.readouterr()
@@ -665,6 +739,23 @@ def test_main_keeps_old_scores_when_pagespeed_fails(rp, monkeypatch):
 
     assert open(auto_file(rp, "pagespeed.svg")).read() == "<svg>previous scores</svg>"
     assert "pagespeed_error_at" in json.load(open(rp.STATE))
+
+
+def test_main_does_not_change_the_state_on_every_failed_check(rp, monkeypatch):
+    """A new time on each run made a commit every six hours with nothing in it to see."""
+    monkeypatch.setattr(rp, "fetch_all", lambda: sample_data(rp))
+    monkeypatch.setattr(rp, "fetch_pagespeed", lambda state: None)
+    rp.main()
+    before = open(rp.STATE).read()
+
+    monkeypatch.setattr(rp, "NOW", rp.NOW + dt.timedelta(hours=6))
+    rp.main()
+    assert open(rp.STATE).read() == before
+
+    ps = {"mobile": scores(91, 92, 93, 94), "desktop": scores(81, 82, 83, 84)}
+    monkeypatch.setattr(rp, "fetch_pagespeed", lambda state: ps)
+    rp.main()
+    assert "pagespeed_error_at" not in json.load(open(rp.STATE))
 
 
 def test_main_saves_fresh_scores(rp, monkeypatch):
@@ -711,5 +802,5 @@ def test_script_runs_end_to_end_from_a_fixture(rp, tmp_path):
     auto = repo / "assets" / "auto"
     names = sorted(p.name for p in auto.iterdir())
     assert names == ["now-building.svg", "pagespeed.svg", "skyline.svg", "yearly.svg"]
-    assert "waiting for the first check" in (auto / "pagespeed.svg").read_text()  # fixture has no scores
+    assert "no scores yet" in (auto / "pagespeed.svg").read_text()  # fixture has no scores
     assert "Starred [o/starred]" in (repo / "README.md").read_text()
