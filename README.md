@@ -304,14 +304,14 @@ I'm an AI architect and engineering leader with 16+ years of building systems th
 <!-- AUTO:ACTIVITY:START -->
 | When | What |
 |---|---|
+| Dec 30, 2026 | Pushed to [engineering-tutorials](https://github.com/ani27051982/engineering-tutorials) |
+| Dec 30, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
+| Dec 29, 2026 | Pushed to [ai-engineering-portfolio-](https://github.com/ani27051982/ai-engineering-portfolio-) |
 | Dec 29, 2026 | Pushed to [engineering-tutorials](https://github.com/ani27051982/engineering-tutorials) |
 | Dec 29, 2026 | Pushed to [animesh-kumar-dubey-portfolio](https://github.com/ani27051982/animesh-kumar-dubey-portfolio) |
 | Dec 29, 2026 | Pushed to [security-observability-tutorials](https://github.com/ani27051982/security-observability-tutorials) |
 | Dec 29, 2026 | Pushed to [engineering-leadership-playbook](https://github.com/ani27051982/engineering-leadership-playbook) |
-| Dec 29, 2026 | Pushed to [ai-engineering-portfolio-](https://github.com/ani27051982/ai-engineering-portfolio-) |
 | Dec 27, 2026 | Pushed to [engineering-tutorials](https://github.com/ani27051982/engineering-tutorials) |
-| Dec 27, 2026 | Pushed to [security-observability-tutorials](https://github.com/ani27051982/security-observability-tutorials) |
-| Dec 27, 2026 | Pushed to [cloud-devops-tutorials](https://github.com/ani27051982/cloud-devops-tutorials) |
 <!-- AUTO:ACTIVITY:END -->
 
 <p align="center"><b>Latest releases</b><br/><sub>Refreshed automatically from my repositories</sub></p>
